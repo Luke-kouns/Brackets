@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\gameobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:gameobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\storageandreasources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:storageandreasources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\shopresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:shopresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\randomgenerationresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:randomgenerationresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|c:\\users\\lbkou\\onedrive\\desktop\\randomcodeprojects\\rougeclone\\util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B11D9C8-B4AF-4CBF-B84E-7612DEE8A1DB}|RougeGame.csproj|solutionrelative:util.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T18:02:49.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RandomGenerationResources.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\RandomGenerationResources.cs",
+              "RelativeDocumentMoniker": "RandomGenerationResources.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\RandomGenerationResources.cs",
+              "RelativeToolTip": "RandomGenerationResources.cs",
+              "ViewState": "AgIAAOABAAAAAAAAAAAowBkAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T19:25:17.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShopResources.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\ShopResources.cs",
+              "RelativeDocumentMoniker": "ShopResources.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\ShopResources.cs",
+              "RelativeToolTip": "ShopResources.cs",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAswNIAAACiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T13:57:00.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StorageAndReasources.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\StorageAndReasources.cs",
+              "RelativeDocumentMoniker": "StorageAndReasources.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\StorageAndReasources.cs",
+              "RelativeToolTip": "StorageAndReasources.cs",
+              "ViewState": "AgIAANACAAAAAAAAAAAIwCwCAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T17:59:25.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UI.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\UI.cs",
+              "RelativeDocumentMoniker": "UI.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\UI.cs",
+              "RelativeToolTip": "UI.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAYwMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T13:40:34.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameObjects.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\GameObjects.cs",
+              "RelativeDocumentMoniker": "GameObjects.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\GameObjects.cs",
+              "RelativeToolTip": "GameObjects.cs",
+              "ViewState": "AgIAAKIHAAAAAAAAAAAAAGEFAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T17:14:08.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\Interfaces.cs",
+              "RelativeDocumentMoniker": "Interfaces.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\Interfaces.cs",
+              "RelativeToolTip": "Interfaces.cs",
+              "ViewState": "AgIAADwBAAAAAAAAAAAYwD8BAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T17:04:59.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Util.cs",
+              "DocumentMoniker": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\Util.cs",
+              "RelativeDocumentMoniker": "Util.cs",
+              "ToolTip": "C:\\Users\\LBKou\\OneDrive\\Desktop\\RandomCodeProjects\\RougeClone\\Util.cs",
+              "RelativeToolTip": "Util.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T15:43:33.92Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

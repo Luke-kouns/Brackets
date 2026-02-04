@@ -1,0 +1,29 @@
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\bin\Debug\net8.0\RougeGame.exe
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\bin\Debug\net8.0\RougeGame.deps.json
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\bin\Debug\net8.0\RougeGame.runtimeconfig.json
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\bin\Debug\net8.0\RougeGame.dll
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\bin\Debug\net8.0\RougeGame.pdb
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.AssemblyInfoInputs.cache
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.AssemblyInfo.cs
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.csproj.CoreCompileInputs.cache
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.sourcelink.json
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.dll
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\refint\RougeGame.dll
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.pdb
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\RougeGame.genruntimeconfig.cache
+C:\Users\Luke Kouns'\Source\Repos\Luke-kouns\RougeClone\obj\Debug\net8.0\ref\RougeGame.dll
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\bin\Debug\net8.0\RougeGame.exe
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\bin\Debug\net8.0\RougeGame.deps.json
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\bin\Debug\net8.0\RougeGame.runtimeconfig.json
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\bin\Debug\net8.0\RougeGame.dll
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\bin\Debug\net8.0\RougeGame.pdb
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.AssemblyInfoInputs.cache
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.AssemblyInfo.cs
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.csproj.CoreCompileInputs.cache
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.dll
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\refint\RougeGame.dll
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.pdb
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\RougeGame.genruntimeconfig.cache
+C:\Users\LBKou\OneDrive\Desktop\RandomCodeProjects\RougeClone\obj\Debug\net8.0\ref\RougeGame.dll
